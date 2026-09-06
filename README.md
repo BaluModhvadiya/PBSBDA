@@ -1,7 +1,5 @@
-# AI-Powered Natural Language Query System for Big Data
+# AI-Powered Data Query System
 Prompt based search in big data analytics
-
-# PBSBDA - Big Data Analytics Query Dashboard
 
 PBSBDA (Prompt-Based Search for Big Data Analytics) is an end-to-end application for querying and visualizing big data insights through natural language inputs. It combines a backend powered by Apache Spark and FastAPI with a modern React-based frontend using TailwindCSS.
 
